@@ -1,0 +1,12 @@
+[
+  { "name": "Anthropic News", "type": "page", "url": "https://www.anthropic.com/news", "on": true },
+  { "name": "Claude Release Notes", "type": "page", "url": "https://claude.com/changelog", "on": true },
+  { "name": "OpenAI News", "type": "rss", "url": "https://openai.com/news/rss.xml", "on": true },
+  { "name": "Google AI Blog", "type": "rss", "url": "https://blog.google/technology/ai/rss/", "on": true },
+  { "name": "Google DeepMind", "type": "rss", "url": "https://deepmind.google/blog/rss.xml", "on": true },
+  { "name": "Figma Blog", "type": "rss", "url": "https://www.figma.com/blog/feed/atom.xml", "on": true },
+  { "name": "Microsoft AI", "type": "rss", "url": "https://news.microsoft.com/source/topics/ai/feed/", "on": false },
+  { "name": "GitHub Changelog", "type": "rss", "url": "https://github.blog/changelog/feed/", "on": false },
+  { "name": "Hugging Face Blog", "type": "rss", "url": "https://huggingface.co/blog/feed.xml", "on": false },
+  { "name": "NVIDIA Blog", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "on": false }
+]
