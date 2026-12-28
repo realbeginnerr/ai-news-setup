@@ -11,7 +11,7 @@ description: 한 사람의 일과 목표를 짧게 인터뷰해 맞춤 AI 뉴스
 
 | 단계 | 할 일 | 읽을 파일 | 끝난 기준 |
 | --- | --- | --- | --- |
-| 1. 사전 확인 | Claude 유료 구독, Windows/Mac, 비용 안내 | [설치·검수](references/install-and-check.md#사전-확인) | 고객이 구독 비용이 따로 든다는 것을 알고 동의함 |
+| 1. 사전 확인 | Claude 유료 구독, Windows/Mac, 비용 안내 | [설치·검수](references/install-and-check.md#사전-확인) | 고객이 구독 비용이 든다는 것을 알고 동의함 |
 | 2. 인터뷰 | 질문 8개를 **한 번에** 보낸다 | [질문지](references/intake.md) | `profile.md` 작성 |
 | 3. 분석 | AI로 도울 일 최대 3개와 순서를 정해 고객에게 보여 준다 | [분석 기준](references/analysis.md) | 고객이 첫 자동화를 확정 |
 | 4. 설치 | 작업 폴더에 파일 4개를 놓고 고객 값으로 고친다 | [설치·검수](references/install-and-check.md#설치) | 수집 스크립트가 새 글을 가져옴 |
